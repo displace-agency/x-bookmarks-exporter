@@ -1,0 +1,42 @@
+{
+  "name": "x-bookmarks-exporter",
+  "version": "1.0.0",
+  "description": "Export your X/Twitter bookmarks to CSV, JSON, and Markdown. Free, no API key needed.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/displace-agency/x-bookmarks-exporter"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "bookmarks",
+    "export",
+    "csv",
+    "backup",
+    "twitter-bookmarks"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "x-bookmarks": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}
